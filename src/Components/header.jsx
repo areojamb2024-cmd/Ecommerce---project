@@ -65,6 +65,7 @@ const Header = () => {
           <Link className="block">Help</Link>
           <Link className="block">Account</Link>
           <Link className="block">Orders</Link>
+          <Link to="/cart" className="block">Cart</Link>
           
         </div>
       )}

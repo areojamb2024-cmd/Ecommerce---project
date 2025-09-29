@@ -5,7 +5,7 @@ const Home = () => {
   return (
     <div>
      
-      <section className="bg-[url('https://i.pinimg.com/736x/99/b5/82/99b5829dea68eb419ea9629ad4fe53cb.jpg ')] bg-cover bg-center text-black py-20 px-6 text-center md:h-screen place-content-center">
+      <section className="bg-[url('https://i.pinimg.com/736x/99/b5/82/99b5829dea68eb419ea9629ad4fe53cb.jpg')] bg-cover bg-center text-black py-20 px-6 text-center md:h-screen place-content-center">
         <h1 className="text-4xl md:text-7xl font-bold mb-4 text-[#e7d6c5]">
           Welcome to Mini Shoporia🛒
         </h1>
